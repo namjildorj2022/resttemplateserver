@@ -14,7 +14,8 @@ spec:
       labels:
         app: mysql
       annotations:
-        sidecar.istio.io/inject: "false"  
+      #  sidecar.istio.io/inject: "false"
+        linkerd.io/inject: "false"  
     spec:
       containers:
         - name: mysql

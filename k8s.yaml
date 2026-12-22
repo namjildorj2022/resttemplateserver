@@ -16,8 +16,8 @@ spec:
    
     spec:
       containers:
-        - name: resttemplateserver
-          image: yklee2002/resttemplateserver
+        - name: resttemplateserver 
+          image: namjildorj/resttemplateserver
           imagePullPolicy: Always
           ports:
             - containerPort: 8080
